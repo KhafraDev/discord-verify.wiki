@@ -1,2 +1,2 @@
 ### Discord Undocumented
-A write-up of the undocumented, secretive, and hidden services on Discordapp.
+A write-up of the undocumented and hidden endpoints on Discord.
