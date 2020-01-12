@@ -14,7 +14,7 @@ A typical request is seen in an email's HTML as viewed above.
 * https://discordapp.com/api/science/ is the base.
 * ``165445892457889792`` is the account's ID, otherwise known as a [snowflake](https://developer.twitter.com/en/docs/basics/twitter-ids).
 * ``28278d4e-a7b5-46ea-a1f4-2ca39b15dffb.gif`` is a 1x1 pixel gif called a [Web beacon](https://en.wikipedia.org/wiki/Web_beacon). The (assumed) intent is to track when a user opens the email, but could have other uses. This could be inserted by the email provider, but is hosted by Discord.
-* The search parameter in the URL, ``properties``, is a base64 encoded string. When decoded, it is seemingly useless bit of information; the purpose of the email. Assumed usage is that it is intended to track user activity, as Discord uses tracking strings often.
+* The search parameter in the URL, ``properties``, is a base64 encoded string. When decoded, it is a seemingly useless bit of information; the purpose of the email. Assumed usage is that it is intended to track user activity, as Discord uses tracking strings often.
 
 ```js
 { email_type: "user_verify_email" }
